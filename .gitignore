@@ -2,3 +2,6 @@ Medical MNIST.zip
 Medical MNIST/
 *.pth
 *.DS_Store
+experiments/
+models/
+inference_samples/
